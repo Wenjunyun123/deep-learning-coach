@@ -1,6 +1,6 @@
 # Deep Learning Coach - Socratic Learning Guide
 
-**[中文文档 →](./README.zh-CN.md)**
+**[中文文档 →](./README_CN.md)**
 
 A Socratic-style learning guide that helps you **deeply understand knowledge** through guided questioning.
 
