@@ -1,5 +1,7 @@
 # 深度学习思考教练 (Deep Learning Coach)
 
+**[English →](./README.md)**
+
 一个帮助你**深度理解知识**的苏格拉底式学习引导器。
 
 ## 不是什么
